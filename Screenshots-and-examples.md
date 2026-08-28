@@ -2,11 +2,11 @@
 
 ## Similar items in result list
 
-![Result List](result_list.png)
+![Result List](https://github.com/ubtue/vufind-collapse-expand/blob/main/img/result_list.png)
 
 ## Similar items as record tab
 
-![Record Tab](RecordTab.png)
+![Record Tab](https://github.com/ubtue/vufind-collapse-expand/blob/main/img/RecordTab.png)
 
 # Live examples
 
