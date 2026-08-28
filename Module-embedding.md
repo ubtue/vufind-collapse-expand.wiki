@@ -1,8 +1,6 @@
-# Enabling the module
-
 Here is the step by step guidance to enable this module:
 
-## Embedding the module
+# Embedding the module
 
 1. Add the following line to `composer.json`:
     * dev-package: `"ubtue/vufind-collapse-expand": "@dev"`  
@@ -40,7 +38,7 @@ Here is the step by step guidance to enable this module:
     }
     ```
 
-## Configure the module
+# Configure the module
 
 Add the config to `config.ini`
 
@@ -69,9 +67,9 @@ expand.rows = 500
 ;expand.nullGroup = false
 ```
 
-## Setup and configuration of user interface 
+# Setup and configuration of user interface 
 
-### Mixin Embedding
+## Mixin Embedding
 
 Add the mixin to your custom theme by referencing it in your `theme.config.php`:
 `'mixins' => ['vufind-collapse-expand']`
@@ -79,11 +77,11 @@ Add the mixin to your custom theme by referencing it in your `theme.config.php`:
 Copy the corresponding folder from this module into the VuFind theme folder or create a symlink to it:
 `vendor/ubtue/vufind-collapse-expand/res/theme` => `themes/vufind-collapse-expand`
 
-### Template includes and overrides
+## Template includes and overrides
 
 The following sections contain information about how to include certain snippets. You might as well also extend/override them in your own theme if necessary.
 
-#### Search result list
+### Search result list
 
 * **Checkbox** (search control) for en-/disabling the grouping 
 
@@ -97,7 +95,7 @@ The following sections contain information about how to include certain snippets
 
     A good point for adding this include would be at the bottom of `<div class="media-body">`, right before the `</div>`.
 
-#### Record Tab
+### Record Tab
 
 CollapseExpand comes with a record tab called `Other Document` to show the expand documents when user access the detail information of the record. Using the feature is simple, just follow the instruction below to activate.
 
@@ -109,7 +107,7 @@ tabs[CollapseExpand] = CollapseExpand
 ...
 ```
 
-#### Language Translation
+### Language Translation
 
 Adding the translation into `[language].ini` for example the english translation:
 
